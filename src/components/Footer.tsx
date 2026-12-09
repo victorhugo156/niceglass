@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 type FooterProps = {
   etsyShopUrl: string;
 };
@@ -12,7 +14,7 @@ export default function Footer({ etsyShopUrl }: FooterProps) {
             Etsy shop
             <span className="sr-only"> (opens in a new tab)</span>
           </a>
-          <a href="#contact">Contact</a>
+          <Link href="#contact">Contact</Link>
         </div>
       </div>
       <p className="site-footer__copy">

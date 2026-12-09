@@ -1,20 +1,19 @@
+import Link from "next/link";
 import HangingLeaf from "@/components/HangingLeaf";
 
 export default function Header() {
   return (
     <header className="site-header">
-      <a className="brand" href="#top">
-        Nice Glass
-      </a>
+      <Link className="brand" href="/">Nice Glass</Link>
       <nav className="nav" aria-label="Main">
-        <a href="#top">Home</a>
-        <a href="#about">About</a>
+        <Link href="/">Home</Link>
+        <Link href="/#about">About</Link>
         {/* Cord hangs from here — between About and Pieces */}
         <span className="nav__leaf-anchor">
           <HangingLeaf />
         </span>
-        <a href="#pieces">Pieces</a>
-        <a href="#contact">Contact</a>
+        <Link href="/pieces">Gallery</Link>
+        <Link href="/#contact">Contact</Link>
       </nav>
     </header>
   );
