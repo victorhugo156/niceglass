@@ -14,7 +14,7 @@ export default function Footer({ etsyShopUrl }: FooterProps) {
             Etsy shop
             <span className="sr-only"> (opens in a new tab)</span>
           </a>
-          <Link href="#contact">Contact</Link>
+          <Link href="/#contact">Contact</Link>
         </div>
       </div>
       <p className="site-footer__copy">
